@@ -4,6 +4,8 @@ GapTrace is a tiny Windows network micro-outage recorder written in Go.
 
 It is designed for failures that disappear before you can diagnose them: a game disconnects, a server browser briefly goes offline, a download stalls, or tethering drops for a few seconds and then recovers.
 
+Public Linux CI on 20 December 2026: [run 50684753854](https://github.com/marcelosofficial-ctrl/GapTrace/actions/runs/50684753854). `go test ./...` passed for the analyze, engine, logcsv and report packages, and `go vet ./...` passed.
+
 ## Download
 
 Current Windows release: **GapTrace 1.0.0**
